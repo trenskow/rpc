@@ -33,6 +33,6 @@
 	},
 	"dependencies": {
 		"@trenskow/json-compressor": "^0.1.30",
-		"keyd": "^2.1.87"
+		"keyd": "^2.1.88"
 	}
 }
